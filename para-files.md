@@ -17,8 +17,7 @@ e.g.
 15 1 
 
 #names   
-Sentences   
-Pictures 
+Sentences Pictures 
 
 #Durations  
 5 5
