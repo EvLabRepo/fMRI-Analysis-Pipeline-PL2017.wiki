@@ -1,6 +1,6 @@
 **Preprocessing**
 
-*[**How to run**](Preprocessing)
+[**How to run**](Preprocessing)
 * [Data.cfg](Data.cfg)
 
 
