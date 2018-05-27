@@ -9,7 +9,7 @@ Output: nii, motion and scripts folders
 
 This command automatically generates data.cfg file used in preprocessing and run_summary.txt file summarizing runs and experiments, then executes the evlab_run_preproc.m script using the steps defined in the default **pipeline_preproc_defaultMNI.cfg** config file:
 
--functional_realign 
+-functional_realign ``
 -functional_center
 
 -functional_art
