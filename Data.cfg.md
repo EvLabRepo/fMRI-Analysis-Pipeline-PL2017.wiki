@@ -3,7 +3,7 @@ The data.cfg file is used in preprocessing. If you run preprocessing using the [
 The data.cfg file contains three fields:
 
 #dicoms  
-path/to/dicom/func_run1
+path/to/dicom/func_run1  
 path/to/dicom/func_run1
 etc.
 
