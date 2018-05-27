@@ -1,1 +1,1 @@
-g
+The run_summary.txt file created during preprocessing contains information on which scans are functional runs, the number of TRs in each functional run, and which experiment(s) belong to each functional run. 
