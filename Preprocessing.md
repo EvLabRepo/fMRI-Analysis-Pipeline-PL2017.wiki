@@ -7,7 +7,9 @@ e.g.preprocess_PL2017('408_FED_20160617a_3T2_PL2017', [3, 7, 9, 11, 13, 15, 17, 
 
 Output: nii, motion and scripts folders
 
-This command automatically generates the [data.cfg](data-config-file) file used in preprocessing and [run_summary.txt](Run-summary) file summarizing runs and experiments, then executes the **evlab_run_preproc.m**, script using the steps defined in the default **pipeline_preproc_defaultMNI.cfg** config file:
+This command automatically generates the [data.cfg](data-config-file) file used in preprocessing and [run_summary.txt](Run-summary) file summarizing runs and experiments, then executes the **evlab_run_preproc.m**, script using the steps defined in the standard **pipeline_preproc_defaultMNI.cfg** config file.
+
+To run a non-standard type of preprocessing, you need to use a [different preproc config file](preproc config file).
 
 -functional_realign  
 -functional_center  
