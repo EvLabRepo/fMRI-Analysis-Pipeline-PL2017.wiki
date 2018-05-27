@@ -1,1 +1,0 @@
-The high-level preprocess_PL2017.m script uses the default **pipeline_preproc_DefaultMNI.cfg** to define preprocessing steps. Other config files for preprocessing are found in /software/evlab17 and contain different combinations of these steps:
