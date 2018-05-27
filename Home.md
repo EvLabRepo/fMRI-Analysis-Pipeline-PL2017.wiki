@@ -1,1 +1,5 @@
-Welcome to the fMRI-Analysis-Pipeline-PL2017 wiki!
+[**Preprocessing**](Preprocessing)   
+-[Data config file](Data.cfg)  
+-[Preprocess config file](r)  
+-[Run summary file](Run summary)
+
