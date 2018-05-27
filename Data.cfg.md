@@ -7,8 +7,8 @@ path/to/dicom/func_run1
 path/to/dicom/func_run1
 etc.
 
-#functionals
+#functionals  
 5 7 9 11 etc.
 
-#RT (TR)
+#RT (TR)  
 2 (unless you use a TR other than 2)
