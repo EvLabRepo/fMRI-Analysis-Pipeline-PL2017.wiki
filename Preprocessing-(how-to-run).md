@@ -20,6 +20,6 @@ This command automatically generates data.cfg file used in preprocessing and run
 
 -functional_smooth
 
- (more info on other steps and non-default preproc*.cfg files in [run options](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/Preprocessing-(run-options))).
+ (detailed info on these and other steps available in non-default preproc*.cfg files in [run options](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/Preprocessing-(run-options))).
 
 Output: nii, motion and scripts folders
