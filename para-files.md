@@ -7,7 +7,7 @@ This field includes two columns (separated by whitespace). The first column indi
 This field includes the named of each condition in an experiment. The order of conditions in this field corresponds to the conditions indices used in the #onsets field. 
 
 #durations   
-This field includes the durations of each condition (in *TRs*) listed in the same order as they appear in the #names field. 
+This field includes the durations of each condition (*in TRs*) listed in the same order as they appear in the #names field. 
 
 e.g.   
 #onsets  
