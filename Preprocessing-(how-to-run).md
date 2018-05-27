@@ -16,5 +16,4 @@ This command automatically generates data.cfg file used in preprocessing and run
 -functional_smooth  
 -functional_smooth
 
- (detailed info on these and other steps available in non-default preproc*.cfg files in [run options](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/Preprocessing-(run-options))).
-
+To view descriptions of _all_ (default & non-default) preprocessing step options found in the
