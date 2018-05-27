@@ -1,6 +1,6 @@
 Cat files indicate in which functional runs an experiment was administered, and point to the [para files](para-files) associated with those runs. 
 
-Cat files are named `subject`_`expt`.cat
+Cat files are named <<subject>>_<<expt>>.cat
 
 Cat files include three fields:
 
