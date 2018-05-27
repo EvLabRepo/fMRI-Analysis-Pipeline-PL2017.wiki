@@ -10,10 +10,10 @@ Output: nii, motion and scripts folders
 This command automatically generates data.cfg file used in preprocessing and run_summary.txt file summarizing runs and experiments, then executes the evlab_run_preproc.m script using the steps defined in the default **pipeline_preproc_defaultMNI.cfg** config file:
 
 -functional_realign  
--functional_center 
+-functional_center  
 -functional_art   
--functional_segment&normalize_direct
--functional_smooth
+-functional_segment&normalize_direct  
+-functional_smooth  
 -functional_smooth
 
  (detailed info on these and other steps available in non-default preproc*.cfg files in [run options](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/Preprocessing-(run-options))).
