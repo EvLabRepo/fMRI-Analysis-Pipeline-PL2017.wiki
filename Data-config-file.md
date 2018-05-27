@@ -6,7 +6,7 @@ The data.cfg file contains three fields:
 
 #dicoms  
 path/to/dicom/func_run1   
-path/to/dicom/func_run2
+path/to/dicom/func_run2   
 etc.
 
 #functionals  
