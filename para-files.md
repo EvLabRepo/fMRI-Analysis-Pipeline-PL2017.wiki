@@ -9,12 +9,12 @@ This field includes the named of each condition in an experiment. The order of c
 #durations   
 This field includes the durations of each condition (in *TRs*) listed in the same order as they appear in the #names field. 
 
-e.g.
+e.g.   
 #onsets  
-0 1
-5 2
-10 2
-15 1
+0 1  
+5 2  
+10 2  
+15 1 
 
 #names 
 Sentences Pictures
