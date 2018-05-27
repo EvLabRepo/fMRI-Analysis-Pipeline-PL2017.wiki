@@ -1,4 +1,4 @@
 [**Preprocessing**](Preprocessing)   
--[Data.cfg](Data.cfg)  
--['*'prepoc'*'.cfg](r)
+-[Data config file](Data.cfg)  
+-[Preprocess config file](r)
 
