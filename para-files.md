@@ -1,1 +1,1 @@
-para files yay
+Para files define which experiment conditions were shown during which TRs in a scan. 
