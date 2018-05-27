@@ -9,7 +9,8 @@ This field includes the named of each condition in an experiment. The order of c
 #durations   
 This field includes the durations of each condition (*in TRs*) listed in the same order as they appear in the #names field. 
 
-e.g.   
+e.g. the following (mini) para file for a functional scan where TR=2s, the 'Sentences' condition is shown for a duration of 10s at time 0 and time 30s, and the 'Pictures' conditions is shown for a duration of 10s at time 10s and time 20s. 
+
 #onsets  
 0 1  
 5 2  
