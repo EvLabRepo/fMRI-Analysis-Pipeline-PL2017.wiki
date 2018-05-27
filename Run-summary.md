@@ -1,1 +1,3 @@
-The run_summary.txt file created during preprocessing contains information on which scans are functional runs, the number of TRs in each functional run, and which experiment(s) belong to each functional run. 
+The run_summary.txt file created during preprocessing contains information on which scans are functional runs, the number of TRs in each functional run, and which experiment(s) belong to each functional run. If more than one experiment could belong to a functional run (based on the number of TRs), the run summary file lists all possible experiments.
+
+An example run_summary.txt file can be downloaded [here](https://www.dropbox.com/s/cl13psg3dzec5er/run_summary.txt?dl=1)
