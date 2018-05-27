@@ -5,7 +5,7 @@ An example data.cfg file can be downloaded [here](https://www.dropbox.com/s/gi23
 The data.cfg file contains three fields:
 
 #dicoms  
-path/to/dicom/func_run1 
+path/to/dicom/func_run1   
 path/to/dicom/func_run2
 etc.
 
