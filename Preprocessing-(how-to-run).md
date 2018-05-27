@@ -16,4 +16,4 @@ This command automatically generates data.cfg file used in preprocessing and run
 -functional_smooth  
 -functional_smooth
 
-To view descriptions of _all_ (default & non-default) preprocessing step options found in the
+Other non-default preprocessing config (.cfg) files are located in /software/evlab17. To view descriptions of _all_ (default & non-default) preprocessing step options found in these config files, cd to /software/evlab17 in matlab and run "help evlab17_run_preproc"
