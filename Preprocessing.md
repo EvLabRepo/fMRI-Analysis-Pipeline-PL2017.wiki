@@ -1,6 +1,7 @@
 For standard preprocessing, use the high-level script **preprocess_PL2017.m** in /mindhive/evlab/u/Shared/ANALYSIS
 
-Command: preprocess_PL2017(subject)
+Command: preprocess_PL2017(subject)  
+-optional argument: [functional_runs](#functional-runs)
 
 e.g.preprocess_PL2017('408_FED_20160617a_3T2_PL2017', [3, 7, 9, 11, 13, 15, 17, 21, 23])
 
