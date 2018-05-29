@@ -6,6 +6,10 @@ Example: firstlevel_PL2017('408_FED_20160617a_3T2_PL2017', 'langlocSN')
 
 Output: firstlevel_<<experiment>experiment> folder
 
-This command automatically generates the [model config file](model-config-file) used in first-level analyses, then executes the evlab_run_model.m, script using the steps defined in the standard pipeline_preproc_defaultMNI.cfg config file.
+***firstlevel_PL2017.m*** automatically generates the [model config file](model-config-file) used in first-level analyses, then executes the [evlab_run_model.m](#evlab_run_model), script using the steps defined in the standard pipeline_preproc_defaultMNI.cfg config file.
 
 To run a non-standard type of preprocessing, you need to use a different preproc config file.
+
+## model config file
+
+## evlab_run_model
