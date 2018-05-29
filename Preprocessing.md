@@ -1,6 +1,6 @@
 For standard preprocessing, use the high-level script **preprocess_PL2017.m** in /mindhive/evlab/u/Shared/ANALYSIS
 
-Command: preprocess_PL2017(subject,[functional_runs](#functional-runs5))
+Command: preprocess_PL2017(subject,[functional_runs](#functional-runs))
 
 e.g.preprocess_PL2017('408_FED_20160617a_3T2_PL2017', [3, 7, 9, 11, 13, 15, 17, 21, 23])
 
@@ -11,22 +11,4 @@ This command automatically generates the [data.cfg](data-config-file) file used 
 To run a non-standard type of preprocessing, you need to use a [different preproc config file](preproc-config-file).
 
 
-# Functional-runs
-
-ay
-
-# Functional-runs
-
-ay
-# Functional-runs
-
-ay
-
-# Functional-runs
-
-ay
-
-# Functional-runs5
-
-ay
-
+# functional-runs
