@@ -10,6 +10,5 @@ Output: nii, motion and scripts folders
 To run a non-standard type of preprocessing, you need to use a [different preproc config file](preproc-config-file).
 
 
-# Functional runs
 
 ## Data config file
