@@ -18,7 +18,8 @@ To run a non-standard type of preprocessing, you might need to use a different [
 
 The run_summary.txt file created during preprocessing shows which scans are functional runs, the number of TRs in each functional run, and which experiment(s) belong to each functional run. If more than one experiment could belong to a functional run (based on the number of TRs), the run summary lists all possible experiments.
 
-If you run standard preprocessing using the [high-level script](#how-to-run), the run_summary.txt will be created automatically. Otherwise create one manually in terminal with:      
+If you run standard preprocessing using the [high-level script](#how-to-run), the run_summary.txt will be created automatically. Otherwise create one manually in terminal by:
+      
 python /mindhive/evlab/u/Shared/Useful_Scripts/summarize_experiments_preproc.py -s <subject> -o run_summary.txt
 
 
