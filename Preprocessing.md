@@ -21,7 +21,7 @@ An example run_summary.txt file can be downloaded [here](https://www.dropbox.com
 
 The data.cfg file points to the functional dicoms and lists the indices of functional runs. If you run preprocessing using the [high-level script](#how-to-run), the data.cfg file will be created automatically by pulling functional runs from run_summary.txt. Otherwise, you must create it yourself.
 
-An example data.cfg file can be downloaded [here](https://www.dropbox.com/s/gi23uzge0yc9q4b/data.cfg.rtf?dl=1))
+An example data.cfg file can be downloaded [here](https://www.dropbox.com/s/gi23uzge0yc9q4b/data.cfg.rtf?dl=1).
 
 The data.cfg file contains three fields:
 
