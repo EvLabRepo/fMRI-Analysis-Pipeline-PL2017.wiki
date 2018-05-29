@@ -14,3 +14,18 @@ To run a non-standard type of preprocessing, you need to use a [different prepro
 
 
 ## Data config file
+
+The data.cfg file points to the functional dicoms and lists the indices of functional runs. If you run preprocessing using the [high-level script](#how-to-run), the data.cfg file will be created automatically by pulling functional runs from run_summary.txt. Otherwise, you must create it yourself ([example](https://www.dropbox.com/s/gi23uzge0yc9q4b/data.cfg.rtf?dl=1))
+
+The data.cfg file contains three fields:
+
+#dicoms  
+path/to/dicom/func_run1   
+path/to/dicom/func_run2   
+etc.
+
+#functionals  
+5 7 etc.
+
+#RT (TR)  
+2 (unless you use a TR other than 2)
