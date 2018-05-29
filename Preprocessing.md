@@ -15,7 +15,7 @@ Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) (t
 
 ## Run summary
 
-The run_summary.txt file created during preprocessing shows which scans are functional runs, the number of TRs in each functional run, and which experiment(s) belong to each functional run. If more than one experiment could belong to a functional run (based on the number of TRs), the run summary lists all possible experiments.
+The run_summary.txt file shows which scans are functional runs, the number of TRs in each functional run, and which experiment(s) belong to each functional run. If more than one experiment could belong to a functional run (based on the number of TRs), the run summary lists all possible experiments.
 
 If you run standard preprocessing using the [high-level script](#how-to-run), the run_summary.txt will be created automatically. Otherwise create one manually by running this command in terminal:
       
@@ -26,7 +26,7 @@ An example run_summary.txt file can be downloaded [here](https://www.dropbox.com
 
 ## Data config file
 
-The data.cfg file points to the functional dicoms and lists the indices of functional runs. If you run preprocessing using the [high-level script](#how-to-run), the data.cfg file will be created automatically by pulling functional runs from run_summary.txt. Otherwise, you must create it yourself.
+The data.cfg file points to the functional dicoms and lists the indices of functional runs. If you run preprocessing using the [high-level script](#how-to-run), the data.cfg file will be created automatically by pulling functional runs from run_summary.txt. Otherwise, you must create it manually.
 
 An example data.cfg file can be downloaded [here](https://www.dropbox.com/s/gi23uzge0yc9q4b/data.cfg.rtf?dl=1).
 
