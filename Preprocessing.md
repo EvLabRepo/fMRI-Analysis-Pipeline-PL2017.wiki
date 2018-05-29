@@ -6,7 +6,7 @@ Command: preprocess_PL2017(subject)
 Example: preprocess_PL2017('408_FED_20160617a_3T2_PL2017')
 
 Optional 2nd argument: functional runs  
-Optional 3rd argument: [prepocessing config file](#preprocessing-config-file)
+Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) name
 
 Output: nii, motion and scripts folders
 
