@@ -7,7 +7,7 @@ Example: preprocess_PL2017('408_FED_20160617a_3T2_PL2017')
 
 Output: nii, motion and scripts folders
 
-**preprocess_PL2017.m** automatically generates the [run_summary.txt](#run-summary) file summarizing runs & experiments and the [data.cfg](#data-config-file) file used for preprocessing, then executes the **evlab_run_preproc.m**, script with the steps defined in the standard [pipeline_preproc_defaultMNI.cfg](#pipeline-preproc-defaultMNI.cfg) config file.
+**preprocess_PL2017.m** automatically generates the [run_summary.txt](#run-summary) file summarizing runs & experiments and the [data.cfg](#data-config-file) file used for preprocessing, then executes the **evlab_run_preproc.m**, script with the steps defined in the default [prepocessing config file](#preprocessing-config-file).
 
 To run a non-standard type of preprocessing, you need to use a [different preproc config file](preproc-config-file).
 
@@ -38,4 +38,4 @@ etc.
 #RT (TR)  
 2 (unless you use a TR other than 2)
 
-## pipeline_preproc_defaultMNI.cfg
+## preprocessing config file
