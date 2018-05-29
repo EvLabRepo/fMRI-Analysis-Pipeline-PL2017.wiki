@@ -11,7 +11,11 @@ Output: nii, motion and scripts folders
 
 To run a non-standard type of preprocessing, you need to use a [different preproc config file](preproc-config-file).
 
+## Run summary
 
+The run_summary.txt file created during preprocessing shows which scans are functional runs, the number of TRs in each functional run, and which experiment(s) belong to each functional run. If more than one experiment could belong to a functional run (based on the number of TRs), the run summary lists all possible experiments.
+
+An example run_summary.txt file can be downloaded [here](https://www.dropbox.com/s/cl13psg3dzec5er/run_summary.txt?dl=1).
 
 ## Data config file
 
