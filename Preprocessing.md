@@ -39,3 +39,15 @@ etc.
 2 (unless you use a TR other than 2)
 
 ## Preprocessing config file
+The standard **pipeline_preproc_defaultMNI.cfg** config file defines the following preprocessing steps:
+
+-functional_realign  
+-functional_center  
+-functional_art   
+-functional_segment&normalize_direct  
+-functional_smooth  
+-functional_smooth (yes, smooth 2x)
+
+Non-standard config files are located in /software/evlab17. To view descriptions of _all_ (default & non-default) preprocessing step options found in these config files, cd to /software/evlab17 in matlab and run "help evlab17_run_preproc".
+
+To run preprocessing with a config file other than **pipeline_preproc_defaultMNI.cfg**, you can enter the name of the config file as the third argument in the [high-level script](#how-to-run).
