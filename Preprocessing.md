@@ -5,14 +5,13 @@ For standard preprocessing, use the high-level script **preprocess_PL2017.m** in
 Command: preprocess_PL2017(subject)   
 Example: preprocess_PL2017('408_FED_20160617a_3T2_PL2017')
 
-Optional 2nd argument: functional runs (e.g. [5 7 9 11 13 15])  
-Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) name
-
 Output: nii, motion and scripts folders
 
-**preprocess_PL2017.m** automatically generates the [run_summary.txt](#run-summary) file summarizing runs & experiments and the [data.cfg](#data-config-file) file used for preprocessing, then executes the **evlab_run_preproc.m**, script with the steps defined in the default [prepocessing config file](#preprocessing-config-file).
+**preprocess_PL2017.m** automatically generates the [run_summary.txt](#run-summary) file summarizing runs & experiments, identifies functional runs and creates the [data.cfg](#data-config-file) file used for preprocessing. Then it executes the **evlab_run_preproc.m**, script with the steps defined in the default [prepocessing config file](#preprocessing-config-file).
 
-To run a non-standard type of preprocessing, you might need to use a different [prepocessing config file](#preprocessing-config-file).
+Optional 2nd argument: functional runs (e.g. [5 7 9 11 13 15]) (you shouldn't need to do this)
+
+Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) name (to run non-standard types of preprocessing)
 
 ## Run summary
 
