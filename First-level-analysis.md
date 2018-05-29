@@ -2,8 +2,7 @@
 To run first-level analyses, use the high-level script ***firstlevel_PL2017.m*** in /mindhive/evlab/u/Shared/ANALYSIS
 
 Command: firstlevel_PL2017(subject,experiment)
-
-e.g. firstlevel_PL2017('408_FED_20160617a_3T2_PL2017', 'langlocSN')
+Example: firstlevel_PL2017('408_FED_20160617a_3T2_PL2017', 'langlocSN')
 
 Output: firstlevel_<<experiment>experiment> folder
 
