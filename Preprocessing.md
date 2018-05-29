@@ -5,7 +5,7 @@ For standard preprocessing, use the high-level script **preprocess_PL2017.m** in
 Command: preprocess_PL2017(subject)   
 Example: preprocess_PL2017('408_FED_20160617a_3T2_PL2017')
 
-Optional 2nd argument: functional runs (e.g. [5 7 9 11 13 15])
+Optional 2nd argument: functional runs (e.g. [5 7 9 11 13 15])  
 Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) name
 
 Output: nii, motion and scripts folders
