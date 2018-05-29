@@ -9,9 +9,9 @@ Output: nii, motion and scripts folders
 
 **preprocess_PL2017.m** automatically generates the [run_summary.txt](#run-summary) file summarizing runs & experiments, identifies functional runs and creates the [data.cfg](#data-config-file) file used for preprocessing. Then it executes the **evlab_run_preproc.m**, script with the steps defined in the standard [prepocessing config file](#preprocessing-config-file).
 
-Optional 2nd argument: functional runs (e.g. [5 7 9 11 13 15]) (you shouldn't need to do this)
+Optional 2nd argument: functional runs, e.g. [5 7 9 11 13 15] (you shouldn't need to do this)
 
-Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) name (to run non-standard types of preprocessing)
+Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) (to run non-standard types of preprocessing)
 
 ## Run summary
 
