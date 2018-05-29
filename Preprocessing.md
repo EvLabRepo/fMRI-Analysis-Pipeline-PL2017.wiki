@@ -38,4 +38,4 @@ etc.
 #RT (TR)  
 2 (unless you use a TR other than 2)
 
-## preprocessing config file
+## Preprocessing config file
