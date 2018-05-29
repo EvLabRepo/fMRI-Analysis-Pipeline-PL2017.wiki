@@ -1,5 +1,5 @@
 ## How to run
-Run first-level analyses using the high-level script ***firstlevel_PL2017.m*** in /mindhive/evlab/u/Shared/ANALYSIS
+To run first-level analyses, use the high-level script ***firstlevel_PL2017.m*** in /mindhive/evlab/u/Shared/ANALYSIS
 
 Command: firstlevel_PL2017(subject,experiment)
 
