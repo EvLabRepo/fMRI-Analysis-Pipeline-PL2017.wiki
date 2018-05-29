@@ -1,5 +1,4 @@
-Run preprocessing using the high-level script **preprocess_PL2017.m** in /mindhive/evlab/u/Shared/ANALYSIS
-
+For standard preprocessing, use the high-level script **preprocess_PL2017.m** in /mindhive/evlab/u/Shared/ANALYSIS
 
 Command: preprocess_PL2017(subject,functional_runs)
 
