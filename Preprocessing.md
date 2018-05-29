@@ -15,6 +15,8 @@ To run a non-standard type of preprocessing, you need to use a [different prepro
 
 The run_summary.txt file created during preprocessing shows which scans are functional runs, the number of TRs in each functional run, and which experiment(s) belong to each functional run. If more than one experiment could belong to a functional run (based on the number of TRs), the run summary lists all possible experiments.
 
+If you run standard preprocessing using the [high-level script](#how-to-run), the run_summary.txt will be created automatically. Otherwise 
+
 An example run_summary.txt file can be downloaded [here](https://www.dropbox.com/s/cl13psg3dzec5er/run_summary.txt?dl=1).
 
 ## Data config file
