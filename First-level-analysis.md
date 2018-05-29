@@ -8,10 +8,12 @@ Output: firstlevel_<<experiment>experiment> folder
 
 **firstlevel_PL2017.m** automatically generates the [model config file](#model-config-file) used in first-level analyses, then executes the [evlab_run_model.m](#evlab_run_model), script using the steps defined in the standard [first-level config file](#first-level-config-file).
 
-To run a non-standard type of preprocessing, you need to use a different preproc config file.
+Optional 3rd argument: 'npmod' (to model each unique instance of a condition with [non-parametric modulation](#non-parametric-modulation).
 
 ## Experiment config file
 
 ## First-level config file
+
+## Non-parametric modulation
 
 ## evlab_run_model
