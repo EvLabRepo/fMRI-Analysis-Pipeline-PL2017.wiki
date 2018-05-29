@@ -11,4 +11,4 @@ This command automatically generates the [data.cfg](data-config-file) file used 
 To run a non-standard type of preprocessing, you need to use a [different preproc config file](preproc-config-file).
 
 
-# functional-runs
+# Functional runs
