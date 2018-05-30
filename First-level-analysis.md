@@ -15,7 +15,7 @@ Output: firstlevel_<<experiment>experiment> folder
 **firstlevel_PL2017.m** automatically generates the [model config file](#model-config-file) used in first-level analyses, then executes the [evlab_run_model.m](#evlab_run_model), script using the steps defined in the standard [first-level config file](#first-level-config-file).
 
 Optional 3rd argument: 'npmod' (to model each unique instance of a condition with [non-parametric modulation](#non-parametric-modulation).   
-Optional 4th argument (if using npmod): a single integer indicating the number of instances of each condition.
+Optional 4th argument (if using npmod): a single integer indicating the number of instances of each condition per run.
 
 ## Cat files
 Cat files lives in the subject folder. They indicate in which functional scans an experiment was run, and point to the [para files](para-files) associated with those runs. 
@@ -100,6 +100,8 @@ Non-parametric modulation (npmod) lets you model each instance of a condition in
 
 i) Add a 4th #npmod field to the relevant [para files](#para-files) with a list of '1's for each condition to be modeled individually, in the same order as conditions appear in the #names field.
 
-ii) 
+ii) Add the optional 3rd and 4th arguments when running [firstlevel_PL2017](#how-to-run). For example, if you are modeling the language localizer in which there are 8 trials of both sentences and non-wordlists per run, you would execute:
+
+firstlevel_PL2017('subject','langlocSN','npmod'8)
 
 ## evlab_run_model
