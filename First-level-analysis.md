@@ -3,7 +3,7 @@
 Before running first-level analyses, you need to have set up three files:
 1. [cat file](#cat-file)
 2. [para file](#para-file)
-3. [build-contrasts file[(#build-contrasts-file)
+3. [build-contrasts file](#build-contrasts-file)
 
 To run first-level analyses, use the high-level script **firstlevel_PL2017.m** in /mindhive/evlab/u/Shared/ANALYSIS
 
