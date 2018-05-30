@@ -32,16 +32,9 @@ An example data.cfg file can be downloaded [here](https://www.dropbox.com/s/gi23
 
 The data.cfg file contains three fields:
 
-#dicoms  
-path/to/dicom/func_run1   
-path/to/dicom/func_run2   
-etc.
-
-#functionals  
-5 7 etc.
-
-#RT (TR)  
-2 (unless you use a TR other than 2)
+#dicoms: path to each series of functional dicoms  
+#functionals: indices of functional runs  
+#RT: TR. Should be 2 (unless you use a TR other than 2s)
 
 ## Preprocessing config file
 The standard **pipeline_preproc_defaultMNI.cfg** config file defines the following preprocessing steps:
