@@ -82,9 +82,9 @@ The modelfiles*.cfg file lives in the subject folder. It is named modelfiles_<<e
 
 The modelfiles*.cfg file contains four fields:
 
-#dataset: path to the .mat (evlab17_YEAR_MM_DD_<<RANDSTRING>RANDSTRING>.mat) preprocessing output in the nii folder.
-#design: path to the cat file.
-#model_name: experiment name.
+#dataset: path to the .mat (evlab17_YEAR_MM_DD_<<RANDSTRING>RANDSTRING>.mat) preprocessing output in the nii folder.   
+#design: path to the cat file.   
+#model_name: experiment name.    
 #contrasts: contrast names and definitions (pulled from [build-contrasts file](#build-contrasts-file).
 
 ## First-level config file
