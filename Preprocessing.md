@@ -7,9 +7,9 @@ Example: preprocess_PL2017('408_FED_20160617a_3T2_PL2017')
 
 Output: nii, motion and scripts folders
 
-**preprocess_PL2017.m** automatically generates the [run_summary.txt](#run-summary) file summarizing runs & experiments, identifies functional runs, creates the [data.cfg](#data-config-file) file used for preprocessing, then executes the [evlab_run_preproc.m](#evlab_run_preproc) script with the steps defined in the standard [prepocessing config file](#preprocessing-config-file).
+**preprocess_PL2017.m** creates the [run_summary.txt](#run-summary) file summarizing runs and experiments, identifies functional runs, creates the [data.cfg](#data-config-file) file used for preprocessing, then executes the [evlab_run_preproc.m](#evlab_run_preproc) script with the steps defined in the standard [prepocessing config file](#preprocessing-config-file).
 
-Optional 2nd argument: functional runs, e.g. [5 7 9 11 13 15] (you shouldn't need to do this)
+Optional 2nd argument: functional runs, e.g. [5 7 9 11 13 15] (if you need to enter manually)
 
 Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) (to run non-standard types of preprocessing)
 
