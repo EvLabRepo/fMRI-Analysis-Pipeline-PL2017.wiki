@@ -6,7 +6,7 @@ Cat files include three fields:
 
 #runs: the indices of the functional runs in which the experiment was administered. For instance, if the functional run numbers given in the preprocessing stream are 5, 7, and 9, and you want only runs 7 and 9 to be analyzed for this experiment, then the numbers given here should be 2 and 3. HINT: get the functional run indices for an experiment from **run_summary.txt**.
  
-#path: the path in mindhive to where the para files live.
+#path: the path to where the para files live in mindhive.
 
 #files: the names of the para files
 
