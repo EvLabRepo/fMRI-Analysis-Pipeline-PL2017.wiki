@@ -70,11 +70,11 @@ To add a new experiment to **contrasts_by_expt.txt**, add the contrast names and
 
 langlocSN   
 S S 1   
-N N 1 
-S-N S 1 N -1 
-N-S N 1 S -1 
-minusS S -1 
-minusN N -1  
+N N 1   
+S-N S 1 N -1    
+N-S N 1 S -1    
+minusS S -1    
+minusN N -1    
 langlocSN_end 
 
 ## Model config file
