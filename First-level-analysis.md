@@ -23,15 +23,33 @@ Cat files are named <<subject>subject>_<<expt>expt>.cat
 
 Cat files include three fields:
 
-#runs: the indices of the functional runs in which the experiment was administered. For instance, if the functional run numbers given in the preprocessing stream are 5, 7, and 9, and you want only runs 7 and 9 to be analyzed for this experiment, then the numbers given here should be 2 and 3. HINT: get the functional run indices for an experiment from **run_summary.txt**.
+#runs   
+The indices of the functional runs in which the experiment was administered. For instance, if the functional run numbers given in the preprocessing stream are 5, 7, and 9, and you want only runs 7 and 9 to be analyzed for this experiment, then the numbers given here should be 2 and 3. HINT: get the functional run indices for an experiment from **run_summary.txt**.
  
-#path: the path to where the para files live in mindhive.
+#path  
+the path to where the para files live in mindhive.
 
-#files: the names of the para files
+#files  
+the names of the para files
 
 An example cat file is available for download [here](https://www.dropbox.com/sh/rsv3p509fsixn3w/AADzKOerqCHf3_lkxI6wjigYa?dl=1)
 
 ## Para files
+Para files define which experimental conditions were shown during which TRs in a scan. A standard para file include three fields:
+
+#onsets  
+This field includes two columns (separated by whitespace). The first column indicates time *in TRs*. The second column indicates the index of which condition was shown (index in reference to the #names field). 
+
+#names  
+This field includes the named of each condition in an experiment. The order of conditions in this field corresponds to the condition indices used in the #onsets field. 
+
+#durations   
+This field includes the durations of each condition (*in TRs*) listed in the same order as they appear in the #names field. 
+
+(OPTIONAL) #npmod  
+List '1' for each condition to be modeled with [non-parametric modulation](non-parametric-modulation).
+
+e.g. the following (mini) para file for a functional scan where TR=2s, the 'Sentences' condition is shown for a duration of 10s at time 0 and time 30s, and the 'Pictures' conditions is shown for a duration of 10s at time 10s and time 20s.
 
 ## Build-contrasts file
 
