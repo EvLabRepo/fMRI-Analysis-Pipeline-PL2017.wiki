@@ -1,4 +1,4 @@
-Cat files lives in the subject folder. They indicate in which functional runs an experiment was run, and point to the [para files](para-files) associated with those runs. 
+Cat files lives in the subject folder. They indicate in which functional scans an experiment was run, and point to the [para files](para-files) associated with those runs. 
 
 Cat files are named <<subject>subject>_<<expt>expt>.cat
 
