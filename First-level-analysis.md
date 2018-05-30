@@ -68,8 +68,8 @@ The contrasts for all experiments analyzed in PL2017 live in a single text file 
 
 To add a new experiment to **contrasts_by_expt.txt**, add the contrast names and definitions between the labels <<expt>expt> and <<expt>expt>_end. For instance:
 
-langlocSN 
-S S 1 
+langlocSN   
+S S 1   
 N N 1 
 S-N S 1 N -1 
 N-S N 1 S -1 
