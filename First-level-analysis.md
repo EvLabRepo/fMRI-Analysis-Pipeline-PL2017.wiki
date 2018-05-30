@@ -64,7 +64,9 @@ Sentences Pictures
 5 5
 
 ## Build-contrasts file
-The contrasts for all experiments analyzed in PL2017 live in a single text file calls **contrasts_by_expt.txt** (in /mindhive/evlab/u/Shared/ANALYSIS). This file needs to be updated only once per experiment.
+The contrasts for all experiments analyzed in PL2017 live in a single text file called **contrasts_by_expt.txt** (in /mindhive/evlab/u/Shared/ANALYSIS). This file needs to be updated just once per experiment.
+
+To add a new experiment to **contrasts_by_expt.txt**, add the contrast names and definition between the 'start' and 'end' labels - <<expt>expt> and <<expt>expt>_end
 
 ## Experiment config file
 
