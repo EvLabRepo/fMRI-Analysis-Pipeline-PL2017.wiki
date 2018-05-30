@@ -47,7 +47,7 @@ This field includes the named of each condition in an experiment. The order of c
 This field includes the durations of each condition (*in TRs*) listed in the same order as they appear in the #names field. 
 
 (OPTIONAL) #npmod  
-List '1' for each condition to be modeled with [non-parametric modulation](non-parametric-modulation).
+List '1' for each condition to be modeled with [non-parametric modulation](#non-parametric-modulation).
 
 e.g. the following (mini) para file for a functional scan where TR=2s, the 'Sentences' condition is shown for a duration of 10s at time 0 and time 30s, and the 'Pictures' conditions is shown for a duration of 10s at time 10s and time 20s.
 
