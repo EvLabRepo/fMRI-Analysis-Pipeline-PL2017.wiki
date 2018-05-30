@@ -51,7 +51,20 @@ List '1' for each condition to be modeled with [non-parametric modulation](#non-
 
 e.g. the following (mini) para file for a functional scan where TR=2s, the 'Sentences' condition is shown for a duration of 10s at time 0 and time 30s, and the 'Pictures' conditions is shown for a duration of 10s at time 10s and time 20s.
 
+#onsets  
+0 1  
+5 2  
+10 2  
+15 1 
+
+#names   
+Sentences Pictures 
+
+#Durations  
+5 5
+
 ## Build-contrasts file
+The contrasts for all experiments analyzed in PL2017 live in a single text file calls **contrasts_by_expt.txt** (in /mindhive/evlab/u/Shared/ANALYSIS). This file needs to be updated only once per experiment.
 
 ## Experiment config file
 
