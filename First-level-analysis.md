@@ -102,6 +102,6 @@ i) Add a 4th #npmod field to the relevant [para files](#para-files) with a list 
 
 ii) Add the optional 3rd and 4th arguments when running [firstlevel_PL2017](#how-to-run). For example, if you are modeling the language localizer in which there are 8 trials of both sentences and non-wordlists per run, you would execute:
 
-firstlevel_PL2017('subject','langlocSN','npmod'8)
+firstlevel_PL2017('subject', 'langlocSN', 'npmod', 8)
 
 ## evlab_run_model
