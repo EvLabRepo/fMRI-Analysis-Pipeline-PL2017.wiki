@@ -105,3 +105,6 @@ ii) Add the optional 3rd and 4th arguments when running [firstlevel_PL2017](#how
 firstlevel_PL2017('subject', 'langlocSN', 'npmod', 8)
 
 ## evlab_run_model
+evlab_run_model.m (in /software/evlab17) initiates first-level analysis and is executed by the high-level [firstlevel_PL2017.m](#how-to-run) script. If you need to run first-level without this script, the function takes two arguments:
+
+evlab_run_model('full/path/to/subject/[modelfiles*.cfg](#model-config-file), '[first-level config file](#first-level-config-file)')
