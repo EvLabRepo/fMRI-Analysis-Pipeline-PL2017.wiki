@@ -80,6 +80,8 @@ langlocSN_end
 ## Model config file
 The modelfiles*.cfg file lives in the subject folder. It is named modelfiles_<<expt>expt>.cfg. The [high-level script](#how-to-run) should automatically create this file. 
 
+An modelfiles*.cfg file can be downloaded [here](https://www.dropbox.com/sh/cuekng3risvv36q/AADDQOKKp3jP1aYcrXle7guna?dl=1).
+
 The modelfiles*.cfg file contains four fields:
 
 #dataset: path to the .mat (evlab17_YEAR_MM_DD_<<RANDSTRING>RANDSTRING>.mat) preprocessing output in the nii folder.   
