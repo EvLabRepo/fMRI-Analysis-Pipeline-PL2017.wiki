@@ -7,6 +7,7 @@
 
 
 [**First-level analysis**](First-level-analysis)  
+* [How to run](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/First-level-analysis#how-to-run)
 * [Cat files](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/First-level-analysis#cat-files)  
 * [Para files](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/First-level-analysis#para-files)
 * [Build-contrasts file](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/First-level-analysis#build-contrasts-file)
