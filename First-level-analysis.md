@@ -14,7 +14,8 @@ Output: firstlevel_<<experiment>experiment> folder
 
 **firstlevel_PL2017.m** automatically generates the [model config file](#model-config-file) used in first-level analyses, then executes the [evlab_run_model.m](#evlab_run_model), script using the steps defined in the standard [first-level config file](#first-level-config-file).
 
-Optional 3rd argument: 'npmod' (to model each unique instance of a condition with [non-parametric modulation](#non-parametric-modulation).
+Optional 3rd argument: 'npmod' (to model each unique instance of a condition with [non-parametric modulation](#non-parametric-modulation).   
+Optional 4th argument (if using npmod): a single integer indicating the number of instances of each condition.
 
 ## Cat files
 Cat files lives in the subject folder. They indicate in which functional scans an experiment was run, and point to the [para files](para-files) associated with those runs. 
@@ -95,5 +96,10 @@ The standard **pipeline_model_default.cfg** config file defined first-level anal
 Non-standard config files are located in /software/evlab17. To view descriptions of _all_ analysis parameters options found in these config files, cd to /software/evlab17 in matlab and run "help evlab17_run_model".
 
 ## Non-parametric modulation
+Non-parametric modulation (npmod) lets you model each instance of a condition individually. To run first-level analyses with npmod, you need to do two things:
+
+i) Add a 4th #npmod field to the relevant [para files](#para-files) with a list of '1's for each condition to be modeled individually, in the same order as conditions appear in the #names field.
+
+ii) 
 
 ## evlab_run_model
