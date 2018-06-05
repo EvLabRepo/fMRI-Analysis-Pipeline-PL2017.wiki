@@ -65,7 +65,7 @@ Sentences Pictures
 5 5
 
 ## Build-contrasts file
-The contrasts for all experiments analyzed in PL2017 live in a single text file called **contrasts_by_expt.txt** (in /mindhive/evlab/u/Shared/ANALYSIS). This file needs to be updated just once per experiment. The [high-level script](#how-to-run) uses **contrasts_by_expt.txt** to copy contrast names and definitions into the [model config file](#model-config-file).
+The contrasts for all experiments analyzed in PL2017 live in a single text file called **contrasts_by_expt.txt** (in /mindhive/evlab/u/Shared/ANALYSIS). This file needs to be updated just once per experiment. The [high-level script](#high-level-script) uses **contrasts_by_expt.txt** to copy contrast names and definitions into the [model config file](#model-config-file).
 
 To add a new experiment to **contrasts_by_expt.txt**, add the contrast names and definitions between the labels <<expt>expt> and <<expt>expt>_end. For instance:
 
@@ -79,7 +79,7 @@ minusN N -1
 langlocSN_end 
 
 ## Model config file
-The modelfiles*.cfg file lives in the subject folder. It is named modelfiles_<<expt>expt>.cfg. The [high-level script](#how-to-run) should automatically create this file. 
+The modelfiles*.cfg file lives in the subject folder. It is named modelfiles_<<expt>expt>.cfg. The [high-level script](#high-level-script) should automatically create this file. 
 
 An modelfiles*.cfg file can be downloaded [here](https://www.dropbox.com/sh/cuekng3risvv36q/AADDQOKKp3jP1aYcrXle7guna?dl=1).
 
@@ -100,11 +100,11 @@ Non-parametric modulation (npmod) lets you model each instance of a condition in
 
 i) Add a 4th #npmod field to the relevant [para files](#para-files) with a list of '1's for each condition to be modeled individually, in the same order as conditions appear in the #names field.
 
-ii) Add the optional 3rd and 4th arguments when running [firstlevel_PL2017](#how-to-run). For example, if you are modeling the language localizer in which there are 8 trials of both sentences and non-wordlists per run, you would execute:
+ii) Add the optional 3rd and 4th arguments when running [firstlevel_PL2017](#high-level-script). For example, if you are modeling the language localizer in which there are 8 trials of both sentences and non-wordlists per run, you would execute:
 
 firstlevel_PL2017('subject', 'langlocSN', 'npmod', 8)
 
 ## evlab_run_model
-evlab_run_model.m (in /software/evlab17) initiates first-level analysis and is executed by the high-level [firstlevel_PL2017.m](#how-to-run) script. If you need to run first-level without this script, the function takes two arguments:
+evlab_run_model.m (in /software/evlab17) initiates first-level analysis and is executed by the high-level [firstlevel_PL2017.m](#high-level-script) script. If you need to run first-level without this script, the function takes two arguments:
 
 evlab_run_model('full/path/to/subject/[modelfiles*.cfg](#model-config-file), '[first-level config file](#first-level-config-file)')
