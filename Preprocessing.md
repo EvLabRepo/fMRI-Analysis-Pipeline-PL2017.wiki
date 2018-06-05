@@ -1,4 +1,4 @@
-## How to run
+## High-level script
 
 To run standard preprocessing, use the high-level script **preprocess_PL2017.m** in /mindhive/evlab/u/Shared/ANALYSIS
 
@@ -17,7 +17,7 @@ Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) (t
 
 The run_summary.txt file lives in each subject folder and shows which scans are functional runs, the number of TRs in each functional run, and which experiment(s) belong to each functional run. If more than one experiment could belong to a functional run (based on the number of TRs), the run summary lists all possible experiments.
 
-If you run standard preprocessing using the [high-level script](#how-to-run), the run_summary.txt will be created automatically. Otherwise create one manually by running this command in terminal:
+If you run standard preprocessing using the [high-level script](#high-level-script), the run_summary.txt will be created automatically. Otherwise create one manually by running this command in terminal:
       
 python /mindhive/evlab/u/Shared/Useful_Scripts/summarize_experiments_preproc.py -s <<subject>subject> -o run_summary.txt
 
@@ -26,7 +26,7 @@ An example run_summary.txt file can be downloaded [here](https://www.dropbox.com
 
 ## Data config file
 
-The data.cfg file lives in the subject folder. It points to the functional dicoms and lists the indices of functional runs. If you run preprocessing using the [high-level script](#how-to-run), the data.cfg file will be created automatically by pulling functional runs from run_summary.txt. Otherwise, you must create it manually.
+The data.cfg file lives in the subject folder. It points to the functional dicoms and lists the indices of functional runs. If you run preprocessing using the [high-level script](#high-level-script), the data.cfg file will be created automatically by pulling functional runs from run_summary.txt. Otherwise, you must create it manually.
 
 An example data.cfg file can be downloaded [here](https://www.dropbox.com/s/gi23uzge0yc9q4b/data.cfg.rtf?dl=1).
 
@@ -48,9 +48,9 @@ The standard **pipeline_preproc_defaultMNI.cfg** config file defines the followi
 
 Non-standard config files are located in /software/evlab17. To view descriptions of _all_ (default & non-default) preprocessing step options found in these config files, cd to /software/evlab17 in matlab and run "help evlab17_run_preproc".
 
-To run preprocessing with a config file other than **pipeline_preproc_defaultMNI.cfg**, you can enter the name of the config file as the 3rd argument in the [preprocess_PL2017.m](#how-to-run).
+To run preprocessing with a config file other than **pipeline_preproc_defaultMNI.cfg**, you can enter the name of the config file as the 3rd argument in the [preprocess_PL2017.m](#high-level-script).
 
 ## evlab_run_preproc
-evlab_run_preproc.m (in /software/evlab17) initiates preprocessing and is executed by the high-level [preprocess_PL2017.m](#how-to-run) script. If you need to run preprocessing without the high-level script, the function takes two arguments:
+evlab_run_preproc.m (in /software/evlab17) initiates preprocessing and is executed by the high-level [preprocess_PL2017.m](#high-level-script) script. If you need to run preprocessing without the high-level script, the function takes two arguments:
 
 evlab_run_preproc('full/path/to/subject/[data.cfg](#data-config-file), '[prepocessing config file](#preprocessing-config-file)')
