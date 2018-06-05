@@ -1,5 +1,5 @@
 [**Preprocessing**](Preprocessing)   
-* [How to run](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/Preprocessing#how-to-run)  
+* [High-level script](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/Preprocessing#high-level-script)  
 * [Run summary](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/Preprocessing#run-summary)  
 * [Data config file](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/Preprocessing#data-config-file)
 * [Preprocessing config file](https://github.com/EvLabRepo/fMRI-Analysis-Pipeline-PL2017/wiki/Preprocessing#preprocessing-config-file)
