@@ -1,4 +1,4 @@
-## How to run
+## High-level script
 
 Before running first-level analyses, you need to have set up three files:
 1. [cat file](#cat-files)
