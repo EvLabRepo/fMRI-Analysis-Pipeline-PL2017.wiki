@@ -13,6 +13,9 @@ Optional 2nd argument: functional runs, e.g. [5 7 9 11 13 15] (if you need to en
 
 Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) (to run non-standard types of preprocessing)
 
+(once you run this it should take a while)
+
+
 ## Run summary
 
 The run_summary.txt file lives in each subject folder and shows which scans are functional runs, the number of TRs in each functional run, and which experiment(s) belong to each functional run. If more than one experiment could belong to a functional run (based on the number of TRs), the run summary lists all possible experiments.
