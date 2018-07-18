@@ -29,6 +29,7 @@ The indices of the functional runs in which the experiment was administered. For
  
 #path  
 the path to where the para files live in mindhive.
+(don't forget to add the specific experiment folder within the PARAS folder if your paras live there!)
 
 #files  
 the names of the para files
