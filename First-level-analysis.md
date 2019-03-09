@@ -92,7 +92,7 @@ The modelfiles*.cfg file contains four fields:
 #contrasts: contrast names and definitions (pulled from [build-contrasts file](#build-contrasts-file).
 
 ## First-level config file
-The standard **pipeline_model_default.cfg** config file defined first-level analysis parameters. 
+The standard **pipeline_model_Default.cfg** config file defined first-level analysis parameters. 
 
 Non-standard config files are located in /software/evlab17. To view descriptions of _all_ analysis parameters options found in these config files, cd to /software/evlab17 in matlab and run "help evlab17_run_model".
 
