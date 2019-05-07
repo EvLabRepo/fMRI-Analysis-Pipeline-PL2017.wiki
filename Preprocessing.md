@@ -40,7 +40,7 @@ The data.cfg file contains three fields:
 #RT: TR. Should be 2 (unless you use a TR other than 2s)
 
 ## Preprocessing config file
-The standard **pipeline_preproc_defaultMNI.cfg** config file defines the following preprocessing steps:
+The standard **pipeline_preproc_DefaultMNI.cfg** config file defines the following preprocessing steps:
 
 -functional_realign  
 -functional_center  
