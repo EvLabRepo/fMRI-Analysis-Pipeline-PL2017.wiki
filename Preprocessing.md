@@ -51,7 +51,7 @@ The standard **pipeline_preproc_defaultMNI.cfg** config file defines the followi
 
 Non-standard config files are located in /software/evlab17. To view descriptions of _all_ (default & non-default) preprocessing step options found in these config files, cd to /software/evlab17 in matlab and run "help evlab17_run_preproc".
 
-To run preprocessing with a config file other than **pipeline_preproc_defaultMNI.cfg**, you can enter the name of the config file as the 3rd argument in the [preprocess_PL2017.m](#high-level-script).
+To run preprocessing with a config file other than **pipeline_preproc_DefaultMNI.cfg**, you can enter the name of the config file as the 3rd argument in the [preprocess_PL2017.m](#high-level-script).
 
 ## evlab_run_preproc
 evlab_run_preproc.m (in /software/evlab17) initiates preprocessing and is executed by the high-level [preprocess_PL2017.m](#high-level-script) script. If you need to run preprocessing without the high-level script, the function takes two arguments:
