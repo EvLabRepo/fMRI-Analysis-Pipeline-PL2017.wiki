@@ -56,4 +56,4 @@ To run preprocessing with a config file other than **pipeline_preproc_DefaultMNI
 ## evlab_run_preproc
 evlab_run_preproc.m (in /software/evlab17) initiates preprocessing and is executed by the high-level [preprocess_PL2017.m](#high-level-script) script. If you need to run preprocessing without the high-level script, the function takes two arguments:
 
-evlab_run_preproc('full/path/to/subject/[data.cfg](#data-config-file), '[prepocessing config file](#preprocessing-config-file)')
+evlab17_run_preproc('full/path/to/subject/[data.cfg](#data-config-file), '[prepocessing config file](#preprocessing-config-file)')
