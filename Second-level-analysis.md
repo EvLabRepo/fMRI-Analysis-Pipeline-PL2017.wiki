@@ -1,3 +1,26 @@
+If you don’t have it already, create a toolbox folder in your personal directory.
+Personalize the toolbox script (see below) for your project, and save it within that folder.
+
+In the toolbox script:
+* experiment(1) refers to the experiment that will define the areas in which you are constraining the analysis of your critical task. Usually, that’s the langloc task, so *make sure you have the first levels* of the langloc done before proceeding. 
+* experiment(2) refers to the critical experiment you are running, and you’ll have run the first levels before
+
+Things you need to change in the script
+* in experiments struct:
+	* subject names, and make sure they are introduced in the same order
+	* name of experiment 2
+	* pwd2 - working directory of the critical task
+* in ss struct:
+	* swd - change the name of the directory where your data will be saved
+	* EffectOfInterest_contrasts
+* if you are not doing the analysis within the language fROIs, you have to also change
+	* EffectOfInterest_contrasts
+		* in experiments struct
+			* pwd2 - folder with your localizer data
+		* in ss struct
+			* Localizer_contrasts
+			* ManualROIs
+
 
 experiments(1)=struct(...
     'name','loc',...% language localizer 
