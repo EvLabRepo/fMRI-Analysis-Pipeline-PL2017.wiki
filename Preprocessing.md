@@ -15,6 +15,10 @@ Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) (t
 
 (once you run this it should take a while)
 
+*If you are running into issues.  Try doing this in terminal:
+nano .bashrc
+export PATH="$PATH:~/scripts:/usr/lib/afni/bin:/mindhive/evlab/u/Shared/Useful_Scripts_EvLab_Perms"
+
 
 ## Run summary
 
