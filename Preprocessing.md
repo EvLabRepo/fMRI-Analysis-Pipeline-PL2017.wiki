@@ -17,6 +17,7 @@ Optional 3rd argument: [prepocessing config file](#preprocessing-config-file) (t
 
 *If you are running into issues.  Try doing this in terminal:
 nano .bashrc
+
 export PATH="$PATH:~/scripts:/usr/lib/afni/bin:/mindhive/evlab/u/Shared/Useful_Scripts_EvLab_Perms"
 
 
