@@ -28,6 +28,7 @@ If you run standard preprocessing using the [high-level script](#high-level-scri
       
 python /mindhive/evlab/u/Shared/Useful_Scripts/summarize_experiments_preproc.py -s <<subject>subject> -o run_summary.txt
 
+If this is the first time this experiment is being run, you may have to edit summarize_experiments_preproc.py.  Add your experiment to the list along with the TRs for each run.  If there is another experiment with the same number of TRs as your experiment, simply add your experiment name after a slash. 
 
 An example run_summary.txt file can be downloaded [here](https://www.dropbox.com/s/cl13psg3dzec5er/run_summary.txt?dl=1).
 
